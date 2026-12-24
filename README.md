@@ -2,8 +2,6 @@
 
 Graduate from Macquarie University with a double degree: **Bachelor of Commerce (Cyber Security Governance)** and **Bachelor of Information Technology (Data Science)**.
 
-I work where data, machine learning, and security meet: building models, analysing data, and testing how much those models leak.
-
 🔎 Looking for graduate roles in **data analytics**, **security operations (SOC)**, and **governance, risk & compliance (GRC)**.
 
 ## Featured projects
